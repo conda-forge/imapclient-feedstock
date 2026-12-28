@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: IMAPClient
-  version: "4.3.0"
+  version: "5.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | lower }}-${{ version }}.tar.gz
-  sha256: 71c9cb3e8ee0835bcae79b49c9059ef26901a308c94261f7a7002bd76ada5ad8
+  sha256: 1d6cd2dc510028dd03b0d107244b2154ffb73d5e70012e04bcdb4164697ef6d6
 
 build:
   number: 0
